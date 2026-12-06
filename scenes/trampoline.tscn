@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://bcahjpdnd8i11"]
+
+[ext_resource type="Texture2D" uid="uid://b1p3a7g4yrdo4" path="res://assets/trampo.png" id="1_2yctu"]
+[ext_resource type="Script" uid="uid://l13mdegqr5qq" path="res://script/trampoline.gd" id="1_nytqh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t47ww"]
+size = Vector2(24, 5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nytqh"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ne3y"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5gay0"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(96, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64cc3"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(144, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqe70"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(192, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62mwn"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(240, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so26s"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(288, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ys5mn"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(336, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxfbg"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_80pfj"]
+atlas = ExtResource("1_2yctu")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3fxfg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nytqh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ne3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5gay0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_64cc3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqe70")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62mwn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_so26s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ys5mn")
+}],
+"loop": 0,
+"name": &"bounce",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxfbg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_80pfj")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3fxfg"]
+size = Vector2(48, 11)
+
+[node name="Trampoline" type="StaticBody2D" unique_id=771887829]
+collision_mask = 0
+script = ExtResource("1_nytqh")
+
+[node name="bouncearea" type="Area2D" parent="." unique_id=1335026256]
+collision_layer = 0
+collision_mask = 2
+
+[node name="councing area" type="CollisionShape2D" parent="bouncearea" unique_id=1229669953]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_t47ww")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=944588124]
+sprite_frames = SubResource("SpriteFrames_3fxfg")
+animation = &"bounce"
+autoplay = "idle"
+frame = 7
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1399374174]
+position = Vector2(0, 19)
+shape = SubResource("RectangleShape2D_3fxfg")

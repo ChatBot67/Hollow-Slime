@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://djiboafqx2b6u"]
+
+[ext_resource type="Texture2D" uid="uid://btosuwpedk1bc" path="res://assets/hp.png" id="1_ahhtf"]
+[ext_resource type="Script" uid="uid://c3pstu0rb3q4" path="res://script/health_energy_bar.gd" id="2_oo0fn"]
+
+[node name="hud" type="CanvasLayer" unique_id=1823225260]
+
+[node name="health_energy bar" type="Sprite2D" parent="." unique_id=1033508479]
+position = Vector2(16, 16)
+scale = Vector2(4, 4)
+texture = ExtResource("1_ahhtf")
+centered = false
+hframes = 21
+vframes = 11
+script = ExtResource("2_oo0fn")

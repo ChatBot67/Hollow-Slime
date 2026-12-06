@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://byfs0l5rnfvej"]
+
+[ext_resource type="Script" uid="uid://bxciwvwmbhpv7" path="res://assets/arror.gd" id="1_h7y28"]
+[ext_resource type="Texture2D" uid="uid://4ytpchlaaxsb" path="res://assets/Arrow.png" id="1_s1qsq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3fxfg"]
+size = Vector2(43, 12)
+
+[node name="arror" type="Area2D" unique_id=1208263771]
+scale = Vector2(0.5, 0.5)
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_h7y28")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1807285995]
+texture = ExtResource("1_s1qsq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=575474049]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_3fxfg")

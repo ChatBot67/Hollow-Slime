@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://gttsq6volxx1"]
+
+[ext_resource type="PackedScene" uid="uid://cy068mwxvnc2y" path="res://scenes/player.tscn" id="1_4ekwj"]
+[ext_resource type="PackedScene" uid="uid://djiboafqx2b6u" path="res://scenes/hud.tscn" id="4_4ccfe"]
+[ext_resource type="PackedScene" uid="uid://ds6rkrhtqosff" path="res://scenes/boss.tscn" id="5_y52uh"]
+[ext_resource type="PackedScene" uid="uid://cxk84cnuxlbtu" path="res://scenes/spear.tscn" id="7_n3dnb"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3fxfg"]
+distance = 25.0
+
+[node name="testworld" type="Node2D" unique_id=112623392]
+position = Vector2(336, 176)
+
+[node name="floor" type="StaticBody2D" parent="." unique_id=601839497]
+position = Vector2(-117, 176)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=924435417]
+position = Vector2(1, -13)
+shape = SubResource("WorldBoundaryShape2D_3fxfg")
+
+[node name="player" parent="." unique_id=1829799211 instance=ExtResource("1_4ekwj")]
+position = Vector2(-61, -66)
+
+[node name="Camera2D2" type="Camera2D" parent="player" unique_id=249528695]
+position = Vector2(1, 0)
+
+[node name="hud" parent="." unique_id=1823225260 instance=ExtResource("4_4ccfe")]
+
+[node name="spear" parent="." unique_id=162631206 instance=ExtResource("7_n3dnb")]
+position = Vector2(1043, 62)
+
+[node name="boss" parent="." unique_id=2146887127 instance=ExtResource("5_y52uh")]
+position = Vector2(-170, 90)

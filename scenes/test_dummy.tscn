@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://be3c5m1utvb6j"]
+
+[ext_resource type="Script" uid="uid://cgs70h3lgljt0" path="res://script/test_dummy.gd" id="1_p43bn"]
+[ext_resource type="PackedScene" uid="uid://rutiqgkxv6o8" path="res://scenes/enemy_projectile.tscn" id="2_gionw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3fxfg"]
+size = Vector2(40, 99)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t47ww"]
+size = Vector2(92, 131)
+
+[node name="test_dummy" type="CharacterBody2D" unique_id=2028644028]
+collision_layer = 4
+script = ExtResource("1_p43bn")
+projectile_scene = ExtResource("2_gionw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=49802790]
+offset_left = -20.0
+offset_top = -96.0
+offset_right = 20.0
+color = Color(1, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1864963208]
+position = Vector2(0, -48.5)
+shape = SubResource("RectangleShape2D_3fxfg")
+
+[node name="AttackBox" type="Area2D" parent="." unique_id=1094776637]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackBox" unique_id=634812243]
+position = Vector2(0, -48.5)
+shape = SubResource("RectangleShape2D_t47ww")

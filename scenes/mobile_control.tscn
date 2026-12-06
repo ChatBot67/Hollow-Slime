@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c207tv4v0jas2"]
+
+[ext_resource type="Script" uid="uid://d04vgwh877gxl" path="res://scenes/mobile_control.gd" id="1_epa54"]
+[ext_resource type="Texture2D" uid="uid://bihibfvkjef6j" path="res://assets/left.png" id="1_fdkne"]
+[ext_resource type="Texture2D" uid="uid://cuwmcyakn7p1s" path="res://assets/lftpress.png" id="2_db4fk"]
+[ext_resource type="Texture2D" uid="uid://pk0ybgpgl0yp" path="res://assets/riagtht.png" id="3_v3jpq"]
+[ext_resource type="Texture2D" uid="uid://dgkit7ldioshx" path="res://assets/rightpress.png" id="4_epa54"]
+[ext_resource type="Texture2D" uid="uid://c46g6i62xdnv0" path="res://assets/attk.png" id="5_pplgg"]
+[ext_resource type="Texture2D" uid="uid://gdoc56eohaju" path="res://assets/attk press.png" id="6_sx2b7"]
+[ext_resource type="Texture2D" uid="uid://cm6jesgyfecpg" path="res://assets/parry.png" id="7_w3bju"]
+[ext_resource type="Texture2D" uid="uid://lblet60su733" path="res://assets/prrypress.png" id="8_1jrcp"]
+[ext_resource type="Texture2D" uid="uid://bu28arq5hrcmm" path="res://assets/jump.png" id="9_deycu"]
+[ext_resource type="Texture2D" uid="uid://c0itsyx451a61" path="res://assets/jmp press.png" id="10_5vgxc"]
+[ext_resource type="Texture2D" uid="uid://px6jpin7f17c" path="res://assets/spring.png" id="11_i65h0"]
+[ext_resource type="Texture2D" uid="uid://bdso1v7wwlon8" path="res://assets/sprintpress.png" id="12_33pni"]
+
+[node name="mobile control" type="CanvasLayer" unique_id=2038096065]
+layer = 10
+script = ExtResource("1_epa54")
+
+[node name="left" type="TouchScreenButton" parent="." unique_id=1760651136]
+position = Vector2(7, 538)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("1_fdkne")
+texture_pressed = ExtResource("2_db4fk")
+passby_press = true
+action = "move_left"
+
+[node name="right" type="TouchScreenButton" parent="." unique_id=405896462]
+position = Vector2(125, 535)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("3_v3jpq")
+texture_pressed = ExtResource("4_epa54")
+passby_press = true
+action = "move_right"
+
+[node name="attk" type="TouchScreenButton" parent="." unique_id=1812186352]
+position = Vector2(856.00006, 542)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("5_pplgg")
+texture_pressed = ExtResource("6_sx2b7")
+action = "attack"
+
+[node name="parry" type="TouchScreenButton" parent="." unique_id=2039418692]
+position = Vector2(930, 449.00003)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("7_w3bju")
+texture_pressed = ExtResource("8_1jrcp")
+action = "parry"
+
+[node name="juump" type="TouchScreenButton" parent="." unique_id=1376329704]
+position = Vector2(1013, 543)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("9_deycu")
+texture_pressed = ExtResource("10_5vgxc")
+action = "jump"
+
+[node name="dash" type="TouchScreenButton" parent="." unique_id=2033955065]
+position = Vector2(1037, 406)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("11_i65h0")
+texture_pressed = ExtResource("12_33pni")
+action = "dash"

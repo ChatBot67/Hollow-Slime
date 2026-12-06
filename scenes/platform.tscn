@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cn2xo3wqsn8pr"]
+
+[ext_resource type="Texture2D" uid="uid://isv4i8fh6gf0" path="res://scenes/mossy_floating_platforms_.png" id="1_ba0x2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3fxfg"]
+size = Vector2(145, 42)
+
+[node name="platform" type="AnimatableBody2D" unique_id=1103666348]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=268446840]
+texture = ExtResource("1_ba0x2")
+region_enabled = true
+region_rect = Rect2(42.068634, 102.10703, 146.4381, 44.805687)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1837457741]
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_3fxfg")
