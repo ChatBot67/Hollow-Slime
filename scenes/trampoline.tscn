@@ -1,49 +1,49 @@
 [gd_scene format=3 uid="uid://bcahjpdnd8i11"]
 
-[ext_resource type="Texture2D" uid="uid://b1p3a7g4yrdo4" path="res://assets/trampo.png" id="1_2yctu"]
-[ext_resource type="Script" uid="uid://l13mdegqr5qq" path="res://script/trampoline.gd" id="1_nytqh"]
+[ext_resource type="Script" uid="uid://l13mdegqr5qq" path="res://script/trampoline.gd" id="1_4qd8g"]
+[ext_resource type="Texture2D" uid="uid://b1p3a7g4yrdo4" path="res://assets/trampo.png" id="2_ufax2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t47ww"]
 size = Vector2(24, 5)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nytqh"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(0, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1ne3y"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(48, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5gay0"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(96, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_64cc3"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(144, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_oqe70"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(192, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_62mwn"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(240, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_so26s"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(288, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ys5mn"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(336, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uxfbg"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(0, 0, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_80pfj"]
-atlas = ExtResource("1_2yctu")
+atlas = ExtResource("2_ufax2")
 region = Rect2(48, 0, 48, 48)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3fxfg"]
@@ -94,7 +94,7 @@ size = Vector2(48, 11)
 
 [node name="Trampoline" type="StaticBody2D" unique_id=771887829]
 collision_mask = 0
-script = ExtResource("1_nytqh")
+script = ExtResource("1_4qd8g")
 
 [node name="bouncearea" type="Area2D" parent="." unique_id=1335026256]
 collision_layer = 0

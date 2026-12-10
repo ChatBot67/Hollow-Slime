@@ -8,14 +8,9 @@
 [ext_resource type="Texture2D" uid="uid://qec1dwfs7ooh" path="res://scenes/mossy_tileset_.png" id="6_exp5o"]
 [ext_resource type="Texture2D" uid="uid://bd4v5jy5jr2ru" path="res://assets/beautizer.png" id="8_44y22"]
 [ext_resource type="PackedScene" uid="uid://cy068mwxvnc2y" path="res://scenes/player.tscn" id="9_44y22"]
-[ext_resource type="Script" uid="uid://c4wym8cadxp8y" path="res://script/sprite_2d.gd" id="9_68qsa"]
-[ext_resource type="Script" uid="uid://cq84qba0nicj3" path="res://script/smollbeautizer.gd" id="10_68qsa"]
 [ext_resource type="Texture2D" uid="uid://dsyfjcp2be1bt" path="res://assets/beautizersmoll.png" id="10_exp5o"]
 [ext_resource type="Texture2D" uid="uid://bvj4tfufmeam0" path="res://assets/corner.png" id="12_vfwrw"]
-[ext_resource type="Script" uid="uid://c0huwtxhu6bec" path="res://script/crorner.gd" id="13_1srdc"]
-[ext_resource type="Script" uid="uid://drqle3ia864r2" path="res://script/crorner_2.gd" id="14_1srdc"]
 [ext_resource type="Texture2D" uid="uid://cpivnpn0cl575" path="res://assets/inward corner.png" id="15_7s4ry"]
-[ext_resource type="Script" uid="uid://qrfaxay7xl0r" path="res://script/2_ndcornertype.gd" id="15_sc161"]
 [ext_resource type="PackedScene" uid="uid://cn2xo3wqsn8pr" path="res://scenes/platform.tscn" id="17_7s4ry"]
 [ext_resource type="PackedScene" uid="uid://dmrtdifxf8x04" path="res://scenes/ghost_plat.tscn" id="18_y6x7q"]
 [ext_resource type="PackedScene" uid="uid://bcahjpdnd8i11" path="res://scenes/trampoline.tscn" id="19_dwfos"]
@@ -245,14 +240,12 @@ color = Color(0.61960787, 0.96862745, 1, 1)
 position = Vector2(3627.4995, 1047)
 scale = Vector2(0.78120893, 0.7464473)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner20" type="Sprite2D" parent="terrrain" unique_id=1582851449]
 position = Vector2(8309, 1822)
 rotation = -1.5496005
 scale = Vector2(0.78120893, 0.7464473)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="smollbeautizer" type="Sprite2D" parent="terrrain" unique_id=1582049103]
 show_behind_parent = true
@@ -260,42 +253,36 @@ position = Vector2(113.232285, 212.00002)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.75967866)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer2" type="Sprite2D" parent="terrrain" unique_id=2000627776]
 position = Vector2(117.53177, 154)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.90683556)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer4" type="Sprite2D" parent="terrrain" unique_id=933816542]
 position = Vector2(117.00001, 448)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.75967866)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer11" type="Sprite2D" parent="terrrain" unique_id=238247407]
 position = Vector2(116, 510.00003)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.75967866)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer12" type="Sprite2D" parent="terrrain" unique_id=560760692]
 position = Vector2(116, 576)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.75967866)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer13" type="Sprite2D" parent="terrrain" unique_id=1192232372]
 position = Vector2(118.52798, 639)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.865011)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer3" type="Sprite2D" parent="terrrain" unique_id=1549794208]
 show_behind_parent = true
@@ -303,7 +290,6 @@ position = Vector2(115.99999, 117.00001)
 rotation = 1.5707964
 scale = Vector2(1.3857412, 0.75967866)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer5" type="Sprite2D" parent="terrrain" unique_id=1227407361]
 show_behind_parent = true
@@ -311,7 +297,6 @@ position = Vector2(1194.8367, 549.00006)
 rotation = -3.1415925
 scale = Vector2(0.8606933, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer6" type="Sprite2D" parent="terrrain" unique_id=1980839011]
 show_behind_parent = true
@@ -319,7 +304,6 @@ position = Vector2(1147.0001, 550.00006)
 rotation = -3.1415925
 scale = Vector2(1.4091705, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer7" type="Sprite2D" parent="terrrain" unique_id=1468501579]
 show_behind_parent = true
@@ -327,7 +311,6 @@ position = Vector2(1110.0001, 550)
 rotation = -3.1415925
 scale = Vector2(1.4091705, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer8" type="Sprite2D" parent="terrrain" unique_id=1453459844]
 show_behind_parent = true
@@ -335,7 +318,6 @@ position = Vector2(1063, 506)
 rotation = -1.5707964
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer15" type="Sprite2D" parent="terrrain" unique_id=424890353]
 show_behind_parent = true
@@ -343,7 +325,6 @@ position = Vector2(1728, 555.96716)
 rotation = -3.1415925
 scale = Vector2(1.1869856, 0.96484214)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer9" type="Sprite2D" parent="terrrain" unique_id=1527493547]
 show_behind_parent = true
@@ -351,7 +332,6 @@ position = Vector2(1063, 452)
 rotation = -1.5707964
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer16" type="Sprite2D" parent="terrrain" unique_id=1209299727]
 show_behind_parent = true
@@ -359,14 +339,12 @@ position = Vector2(1063, 452)
 rotation = -1.5707964
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer18" type="Sprite2D" parent="terrrain" unique_id=372466456]
 show_behind_parent = true
 position = Vector2(1409, 474)
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer24" type="Sprite2D" parent="terrrain" unique_id=232159779]
 top_level = true
@@ -374,7 +352,6 @@ position = Vector2(1548.0001, 515.97327)
 rotation = 1.5707964
 scale = Vector2(0.8942035, 0.8006687)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer35" type="Sprite2D" parent="terrrain" unique_id=339649180]
 top_level = true
@@ -382,14 +359,12 @@ position = Vector2(2895.0674, 201.4996)
 rotation = 1.5707964
 scale = Vector2(1.5109065, 1.0719872)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer36" type="Sprite2D" parent="terrrain" unique_id=1253607779]
 position = Vector2(2895, 129)
 rotation = 1.5707964
 scale = Vector2(1.5109065, 1.0719872)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer25" type="Sprite2D" parent="terrrain" unique_id=626887267]
 top_level = true
@@ -397,7 +372,6 @@ position = Vector2(1354.0001, 511)
 rotation = -1.5707964
 scale = Vector2(0.8942035, 0.8006687)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer21" type="Sprite2D" parent="terrrain" unique_id=784031494]
 show_behind_parent = true
@@ -405,7 +379,6 @@ position = Vector2(1402, 556)
 rotation = -3.1415925
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer22" type="Sprite2D" parent="terrrain" unique_id=632800325]
 show_behind_parent = true
@@ -413,7 +386,6 @@ position = Vector2(1459.0001, 556)
 rotation = -3.1415925
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer23" type="Sprite2D" parent="terrrain" unique_id=1618002598]
 show_behind_parent = true
@@ -421,35 +393,30 @@ position = Vector2(1490.0001, 556.00006)
 rotation = -3.1415925
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer19" type="Sprite2D" parent="terrrain" unique_id=910942311]
 show_behind_parent = true
 position = Vector2(1466, 474.00003)
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer20" type="Sprite2D" parent="terrrain" unique_id=145423871]
 show_behind_parent = true
 position = Vector2(1500, 474)
 scale = Vector2(1.1869856, 0.90858275)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer14" type="Sprite2D" parent="terrrain" unique_id=415245813]
 position = Vector2(2011.8333, 1565)
 rotation = 1.5707964
 scale = Vector2(1.1869856, 0.9018377)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer34" type="Sprite2D" parent="terrrain" unique_id=821992665]
 position = Vector2(2011.8333, 1565)
 rotation = 1.5707964
 scale = Vector2(1.1869856, 0.9018377)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer10" type="Sprite2D" parent="terrrain" unique_id=926904765]
 top_level = true
@@ -457,7 +424,6 @@ position = Vector2(2919.2659, 995.9136)
 rotation = 1.5707964
 scale = Vector2(1.1299177, 0.9274943)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer26" type="Sprite2D" parent="terrrain" unique_id=14810345]
 top_level = true
@@ -465,49 +431,42 @@ position = Vector2(3619.0002, 1010.07465)
 rotation = -1.5707964
 scale = Vector2(1.1684734, 1.0072857)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer28" type="Sprite2D" parent="terrrain" unique_id=527530937]
 position = Vector2(7093.4204, 2535.0002)
 rotation = -1.5707964
 scale = Vector2(1.1684734, 0.989764)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer30" type="Sprite2D" parent="terrrain" unique_id=1491577690]
 position = Vector2(8318.181, 1782)
 rotation = 1.5707964
 scale = Vector2(1.1684734, 0.84968144)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer31" type="Sprite2D" parent="terrrain" unique_id=1434178778]
 position = Vector2(8318, 1726)
 rotation = 1.5707964
 scale = Vector2(1.1684734, 0.84968144)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer32" type="Sprite2D" parent="terrrain" unique_id=1354447542]
 position = Vector2(8317.001, 1670)
 rotation = 1.5707964
 scale = Vector2(1.1684734, 0.84968144)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer33" type="Sprite2D" parent="terrrain" unique_id=1227824050]
 position = Vector2(8317.001, 1614)
 rotation = 1.5707964
 scale = Vector2(1.1684734, 0.84968144)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer29" type="Sprite2D" parent="terrrain" unique_id=1608256481]
 position = Vector2(8039.2485, 2411.0134)
 rotation = -1.5707964
 scale = Vector2(1.2512617, 0.9794036)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer27" type="Sprite2D" parent="terrrain" unique_id=2082635449]
 top_level = true
@@ -515,14 +474,12 @@ position = Vector2(3668, 1055.6547)
 rotation = -3.1415925
 scale = Vector2(1.1684734, 0.9512289)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="smollbeautizer17" type="Sprite2D" parent="terrrain" unique_id=30316201]
 position = Vector2(2919, 954.6221)
 rotation = 1.5707964
 scale = Vector2(0.9337293, 0.8747364)
 texture = ExtResource("10_exp5o")
-script = ExtResource("10_68qsa")
 
 [node name="crorner" type="Sprite2D" parent="terrrain" unique_id=1188180020]
 top_level = true
@@ -530,14 +487,12 @@ light_mask = 2
 position = Vector2(700, 110)
 scale = Vector2(0.625, 1.7499998)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("13_1srdc")
 
 [node name="crorner2" type="Sprite2D" parent="terrrain" unique_id=2129512282]
 position = Vector2(1229, 239.00002)
 rotation = -3.1415925
 scale = Vector2(0.89106816, 1.0485946)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner5" type="Sprite2D" parent="terrrain" unique_id=1897169869]
 top_level = true
@@ -545,60 +500,51 @@ position = Vector2(2004.4734, 693)
 rotation = -3.1415925
 scale = Vector2(0.9239856, 1.0485946)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner3" type="Sprite2D" parent="terrrain" unique_id=90572725]
 position = Vector2(1227, 540.00006)
 rotation = -1.5707964
 scale = Vector2(0.89106816, 1.0485946)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner4" type="Sprite2D" parent="terrrain" unique_id=1013228190]
 position = Vector2(1073, 542)
 scale = Vector2(0.7187513, 0.9305445)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner11" type="Sprite2D" parent="terrrain" unique_id=1639445516]
 position = Vector2(1366, 484)
 rotation = 1.5707964
 scale = Vector2(0.7187513, 0.9305445)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner12" type="Sprite2D" parent="terrrain" unique_id=779181330]
 position = Vector2(1534.8378, 548.00006)
 rotation = -1.5707964
 scale = Vector2(0.7187513, 1.0454036)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner13" type="Sprite2D" parent="terrrain" unique_id=1297075653]
 position = Vector2(1539.7122, 483.2303)
 rotation = -3.1415925
 scale = Vector2(0.73673767, 0.7461897)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner14" type="Sprite2D" parent="terrrain" unique_id=233200477]
 position = Vector2(1362, 544.00006)
 scale = Vector2(0.7187513, 0.9305445)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner8" type="Sprite2D" parent="terrrain" unique_id=1337365653]
 position = Vector2(2335.0002, 1311.0001)
 scale = Vector2(0.7187513, 0.9305445)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner9" type="Sprite2D" parent="terrrain" unique_id=505322767]
 position = Vector2(2845, 1311)
 rotation = -1.5707964
 scale = Vector2(0.78415465, 1.0000343)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner17" type="Sprite2D" parent="terrrain" unique_id=723890783]
 top_level = true
@@ -606,88 +552,75 @@ position = Vector2(3110.0686, 1596.5541)
 rotation = -3.1415925
 scale = Vector2(0.91160524, 0.917617)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner16" type="Sprite2D" parent="terrrain" unique_id=1589309773]
 position = Vector2(3720, 1819)
 scale = Vector2(0.78415465, 1.0000343)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner18" type="Sprite2D" parent="terrrain" unique_id=483098709]
 position = Vector2(7102.315, 2492.6855)
 rotation = 1.5707964
 scale = Vector2(0.9223944, 0.7432643)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner19" type="Sprite2D" parent="terrrain" unique_id=1367115207]
 position = Vector2(8047.9995, 2366.9998)
 rotation = 1.5707964
 scale = Vector2(0.9223944, 0.7432643)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner10" type="Sprite2D" parent="terrrain" unique_id=1304469131]
 position = Vector2(2905.4243, 1034)
 rotation = -1.5707964
 scale = Vector2(0.81243646, 1.1107875)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner21" type="Sprite2D" parent="terrrain" unique_id=2104550505]
 position = Vector2(8308, 1574)
 rotation = -3.1415925
 scale = Vector2(0.78120893, 0.7464473)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner22" type="Sprite2D" parent="terrrain" unique_id=580646919]
 position = Vector2(4495.0005, 1283)
 scale = Vector2(0.78120893, 0.7464473)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner23" type="Sprite2D" parent="terrrain" unique_id=1671129985]
 position = Vector2(4224.137, 273.12854)
 rotation = -3.1415925
 scale = Vector2(0.7897725, 0.75448227)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner24" type="Sprite2D" parent="terrrain" unique_id=2010229229]
 position = Vector2(4493.6665, 267.43637)
 rotation = 1.5707964
 scale = Vector2(0.6999996, 0.90035695)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner25" type="Sprite2D" parent="terrrain" unique_id=1424067587]
 position = Vector2(5288.2583, 266.59796)
 rotation = -3.1415925
 scale = Vector2(0.61318797, 0.77674407)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner6" type="Sprite2D" parent="terrrain" unique_id=1668365828]
 position = Vector2(1690.0001, 546)
 scale = Vector2(0.7656271, 0.84027237)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="crorner7" type="Sprite2D" parent="terrrain" unique_id=1217106010]
 position = Vector2(1770, 547.00006)
 rotation = -1.5707964
 scale = Vector2(0.7656271, 0.84027237)
 texture = ExtResource("12_vfwrw")
-script = ExtResource("14_1srdc")
 
 [node name="2ndcornertype" type="Sprite2D" parent="terrrain" unique_id=797621016]
 top_level = true
 position = Vector2(120.5, 217)
 scale = Vector2(0.5156248, 0.90625)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype2" type="Sprite2D" parent="terrrain" unique_id=357936178]
 top_level = true
@@ -695,151 +628,129 @@ position = Vector2(123.710884, 109)
 rotation = 1.5707964
 scale = Vector2(0.85921067, 0.64643395)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype5" type="Sprite2D" parent="terrrain" unique_id=1397793729]
 position = Vector2(125, 411)
 rotation = 1.5707964
 scale = Vector2(0.85921067, 0.71796846)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype6" type="Sprite2D" parent="terrrain" unique_id=307060958]
 top_level = true
 position = Vector2(126.99999, 678)
 scale = Vector2(0.85921067, 0.9375009)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype8" type="Sprite2D" parent="terrrain" unique_id=1772779916]
 position = Vector2(2903, 258)
 scale = Vector2(0.87500143, 0.63271236)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype22" type="Sprite2D" parent="terrrain" unique_id=1314365582]
 position = Vector2(9279.902, 84.15831)
 rotation = -3.1415925
 scale = Vector2(1.034311, 0.8681782)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype23" type="Sprite2D" parent="terrrain" unique_id=719235512]
 position = Vector2(9284.27, 1003)
 rotation = -1.5707964
 scale = Vector2(0.87500143, 0.8766168)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype24" type="Sprite2D" parent="terrrain" unique_id=490493419]
 position = Vector2(5305.5, 1008.6315)
 scale = Vector2(0.7343726, 0.70723444)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype21" type="Sprite2D" parent="terrrain" unique_id=2055474947]
 position = Vector2(2903.5137, 84)
 rotation = 1.5707964
 scale = Vector2(0.87500143, 0.90192646)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype19" type="Sprite2D" parent="terrrain" unique_id=1586317505]
 position = Vector2(4242.9995, 1558.9999)
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype20" type="Sprite2D" parent="terrrain" unique_id=268883245]
 position = Vector2(9286, 1297.0001)
 rotation = -3.1415925
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype15" type="Sprite2D" parent="terrrain" unique_id=1644610024]
 top_level = true
 position = Vector2(3132.6262, 2594.9937)
 scale = Vector2(0.91792965, 0.81230676)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype25" type="Sprite2D" parent="terrrain" unique_id=1584388957]
 top_level = true
 position = Vector2(2021, 1583)
 scale = Vector2(0.91792965, 0.81230676)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype16" type="Sprite2D" parent="terrrain" unique_id=1749710999]
 position = Vector2(7085, 2591)
 rotation = -1.5707964
 scale = Vector2(0.8900497, 0.81230676)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype17" type="Sprite2D" parent="terrrain" unique_id=2063291221]
 position = Vector2(8031.0005, 2468.0002)
 rotation = -1.5707964
 scale = Vector2(0.8900497, 0.81230676)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype18" type="Sprite2D" parent="terrrain" unique_id=1234868724]
 position = Vector2(9286, 2345)
 rotation = -1.5707964
 scale = Vector2(0.8900497, 0.81230676)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype11" type="Sprite2D" parent="terrrain" unique_id=1154810723]
 position = Vector2(2862, 1053)
 rotation = 1.5707964
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype12" type="Sprite2D" parent="terrrain" unique_id=738400328]
 position = Vector2(2928, 957.99994)
 rotation = 1.5707964
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype13" type="Sprite2D" parent="terrrain" unique_id=1905305539]
 position = Vector2(3610.9998, 957.99994)
 rotation = -3.1415925
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype14" type="Sprite2D" parent="terrrain" unique_id=1184634734]
 position = Vector2(3700.9998, 1064)
 rotation = -3.1415925
 scale = Vector2(0.8358543, 0.8121076)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype4" type="Sprite2D" parent="terrrain" unique_id=975636675]
 position = Vector2(1055, 413.89206)
 rotation = -3.1415925
 scale = Vector2(0.7875175, 0.88446933)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype7" type="Sprite2D" parent="terrrain" unique_id=2116923035]
 position = Vector2(1671.975, 141)
 rotation = -3.1415925
 scale = Vector2(0.826895, 0.87688977)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype9" type="Sprite2D" parent="terrrain" unique_id=2044638656]
 position = Vector2(1787.0001, 134.00002)
 rotation = 1.5707964
 scale = Vector2(0.69160795, 0.815048)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="2ndcornertype10" type="Sprite2D" parent="terrrain" unique_id=1816745877]
 top_level = true
@@ -847,7 +758,6 @@ position = Vector2(2319.8706, 137.1295)
 rotation = -3.1415925
 scale = Vector2(0.6644047, 0.78784454)
 texture = ExtResource("15_7s4ry")
-script = ExtResource("15_sc161")
 
 [node name="platform" parent="terrrain" unique_id=1103666348 instance=ExtResource("17_7s4ry")]
 position = Vector2(9106, 2261)
@@ -1183,58 +1093,49 @@ shape = SubResource("RectangleShape2D_lt4ew")
 [node name="Sprite2D" type="Sprite2D" parent="terrrain" unique_id=454364532]
 position = Vector2(296, 228)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D9" type="Sprite2D" parent="terrrain" unique_id=1422384942]
 position = Vector2(297, 404)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D12" type="Sprite2D" parent="terrrain" unique_id=865256576]
 top_level = true
 position = Vector2(347, 689)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D13" type="Sprite2D" parent="terrrain" unique_id=1923367155]
 top_level = true
 position = Vector2(673, 688)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D14" type="Sprite2D" parent="terrrain" unique_id=1553832069]
 top_level = true
 position = Vector2(1024, 686)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D15" type="Sprite2D" parent="terrrain" unique_id=1571607247]
 top_level = true
 position = Vector2(1407, 685)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D16" type="Sprite2D" parent="terrrain" unique_id=882718405]
 top_level = true
 position = Vector2(1782, 683)
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D21" type="Sprite2D" parent="terrrain" unique_id=1451718238]
 top_level = true
 position = Vector2(2250, 1590)
 scale = Vector2(1.1041666, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D31" type="Sprite2D" parent="terrrain" unique_id=344483487]
 top_level = true
 position = Vector2(2619, 1590)
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D140" type="Sprite2D" parent="terrrain" unique_id=1194743652]
 position = Vector2(3787, 2595)
@@ -1247,408 +1148,347 @@ top_level = true
 position = Vector2(2900, 1588)
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D43" type="Sprite2D" parent="terrrain" unique_id=1333590367]
 position = Vector2(3122, 1819)
 rotation = 1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D44" type="Sprite2D" parent="terrrain" unique_id=60535459]
 position = Vector2(3122, 2235)
 rotation = 1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D45" type="Sprite2D" parent="terrrain" unique_id=1768842935]
 position = Vector2(3122, 2393)
 rotation = 1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D46" type="Sprite2D" parent="terrrain" unique_id=1995483465]
 top_level = true
 position = Vector2(3369, 2602)
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D48" type="Sprite2D" parent="terrrain" unique_id=465022512]
 position = Vector2(4184, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D49" type="Sprite2D" parent="terrrain" unique_id=239220167]
 top_level = true
 position = Vector2(4584, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D50" type="Sprite2D" parent="terrrain" unique_id=77563102]
 position = Vector2(4984, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D51" type="Sprite2D" parent="terrrain" unique_id=1874713228]
 position = Vector2(5384, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D52" type="Sprite2D" parent="terrrain" unique_id=1757024196]
 position = Vector2(5784, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D53" type="Sprite2D" parent="terrrain" unique_id=612770815]
 position = Vector2(6184, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D54" type="Sprite2D" parent="terrrain" unique_id=666805065]
 position = Vector2(6584, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D55" type="Sprite2D" parent="terrrain" unique_id=817021877]
 position = Vector2(6911, 2601)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D56" type="Sprite2D" parent="terrrain" unique_id=1268410668]
 position = Vector2(7314, 2481)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D57" type="Sprite2D" parent="terrrain" unique_id=1353761873]
 position = Vector2(7714, 2480)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D58" type="Sprite2D" parent="terrrain" unique_id=217299131]
 position = Vector2(7833, 2478)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D59" type="Sprite2D" parent="terrrain" unique_id=1790423028]
 top_level = true
 position = Vector2(8260, 2355)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D60" type="Sprite2D" parent="terrrain" unique_id=1327585885]
 top_level = true
 position = Vector2(8660, 2356)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D61" type="Sprite2D" parent="terrrain" unique_id=390655789]
 position = Vector2(9060, 2355)
 scale = Vector2(1.042466, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D62" type="Sprite2D" parent="terrrain" unique_id=1297572386]
 position = Vector2(9294, 2116.1567)
 rotation = -1.5707964
 scale = Vector2(1.0432819, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D63" type="Sprite2D" parent="terrrain" unique_id=905399183]
 position = Vector2(9294, 1716)
 rotation = -1.5707964
 scale = Vector2(1.0432819, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D64" type="Sprite2D" parent="terrrain" unique_id=155025955]
 position = Vector2(9294, 1471)
 rotation = -1.5707964
 scale = Vector2(1.0432819, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D47" type="Sprite2D" parent="terrrain" unique_id=956883140]
 top_level = true
 position = Vector2(3780.5, 2602)
 scale = Vector2(1.0598955, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D33" type="Sprite2D" parent="terrrain" unique_id=1420785372]
 position = Vector2(3162, 950)
 rotation = 3.1415927
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D34" type="Sprite2D" parent="terrrain" unique_id=37488909]
 position = Vector2(3406, 950)
 rotation = 3.1415927
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D35" type="Sprite2D" parent="terrrain" unique_id=630337340]
 position = Vector2(3710, 1298)
 rotation = -1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D36" type="Sprite2D" parent="terrrain" unique_id=424426667]
 position = Vector2(3711, 1604)
 rotation = -1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D37" type="Sprite2D" parent="terrrain" unique_id=403271757]
 position = Vector2(3940.7937, 1830)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D38" type="Sprite2D" parent="terrrain" unique_id=1367717333]
 position = Vector2(4357, 1830)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D39" type="Sprite2D" parent="terrrain" unique_id=274428650]
 position = Vector2(4773, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D40" type="Sprite2D" parent="terrrain" unique_id=572895576]
 position = Vector2(5188.9995, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D41" type="Sprite2D" parent="terrrain" unique_id=292967174]
 position = Vector2(5602, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D42" type="Sprite2D" parent="terrrain" unique_id=2036261705]
 position = Vector2(6017.9995, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D65" type="Sprite2D" parent="terrrain" unique_id=2095426302]
 position = Vector2(6434, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D66" type="Sprite2D" parent="terrrain" unique_id=583933825]
 position = Vector2(6849.9995, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D67" type="Sprite2D" parent="terrrain" unique_id=847696660]
 position = Vector2(7266, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D68" type="Sprite2D" parent="terrrain" unique_id=319616509]
 position = Vector2(7682, 1831)
 rotation = 3.1415927
 scale = Vector2(1.0844079, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D69" type="Sprite2D" parent="terrrain" unique_id=394062450]
 position = Vector2(8095, 1831)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D70" type="Sprite2D" parent="terrrain" unique_id=1439006424]
 position = Vector2(8095, 1831)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D71" type="Sprite2D" parent="terrrain" unique_id=681197496]
 position = Vector2(8089, 1566)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D72" type="Sprite2D" parent="terrrain" unique_id=787645761]
 position = Vector2(7677, 1566)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D73" type="Sprite2D" parent="terrrain" unique_id=1163803570]
 top_level = true
 position = Vector2(7264, 1566)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D74" type="Sprite2D" parent="terrrain" unique_id=503390792]
 top_level = true
 position = Vector2(6852, 1567)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D75" type="Sprite2D" parent="terrrain" unique_id=879763401]
 position = Vector2(6441, 1567)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D76" type="Sprite2D" parent="terrrain" unique_id=859946615]
 position = Vector2(6028.6455, 1567)
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D77" type="Sprite2D" parent="terrrain" unique_id=2041646739]
 position = Vector2(5616, 1567)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D78" type="Sprite2D" parent="terrrain" unique_id=1165544771]
 position = Vector2(5204, 1567)
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D79" type="Sprite2D" parent="terrrain" unique_id=204602663]
 position = Vector2(4791.3545, 1567)
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D80" type="Sprite2D" parent="terrrain" unique_id=1888445908]
 position = Vector2(4425, 1567)
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D87" type="Sprite2D" parent="terrrain" unique_id=1056639314]
 position = Vector2(9063.6455, 1289)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D88" type="Sprite2D" parent="terrrain" unique_id=744495133]
 position = Vector2(8651.6455, 1289)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D89" type="Sprite2D" parent="terrrain" unique_id=877921694]
 position = Vector2(8238.6455, 1289)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D90" type="Sprite2D" parent="terrrain" unique_id=2117142792]
 position = Vector2(7826.6455, 1290)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D91" type="Sprite2D" parent="terrrain" unique_id=84317479]
 position = Vector2(7415.6455, 1290)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D92" type="Sprite2D" parent="terrrain" unique_id=26718246]
 position = Vector2(7003.291, 1290)
 rotation = 3.1415927
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D93" type="Sprite2D" parent="terrrain" unique_id=105229823]
 position = Vector2(6590.6455, 1290)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D94" type="Sprite2D" parent="terrrain" unique_id=417633324]
 position = Vector2(6178.6455, 1290)
 rotation = 3.1415927
 scale = Vector2(1.074433, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D95" type="Sprite2D" parent="terrrain" unique_id=709287017]
 position = Vector2(5766, 1290)
 rotation = 3.1415927
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D96" type="Sprite2D" parent="terrrain" unique_id=1830393967]
 position = Vector2(5399.6455, 1290)
 rotation = 3.1415927
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D97" type="Sprite2D" parent="terrrain" unique_id=1766592100]
 position = Vector2(4987, 1290)
 rotation = 3.1415927
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D98" type="Sprite2D" parent="terrrain" unique_id=934671712]
 position = Vector2(4707, 1290)
 rotation = 3.1415927
 scale = Vector2(1.0762788, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D81" type="Sprite2D" parent="terrrain" unique_id=1254516541]
 top_level = true
@@ -1656,7 +1496,6 @@ position = Vector2(4234, 1327.0001)
 rotation = 1.5707964
 scale = Vector2(1.0763462, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D82" type="Sprite2D" parent="terrrain" unique_id=574675964]
 top_level = true
@@ -1664,7 +1503,6 @@ position = Vector2(4234, 914)
 rotation = 1.5707964
 scale = Vector2(1.0763462, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D83" type="Sprite2D" parent="terrrain" unique_id=451795781]
 top_level = true
@@ -1672,234 +1510,199 @@ position = Vector2(4234, 496.4301)
 rotation = 1.5707964
 scale = Vector2(1.1001476, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D99" type="Sprite2D" parent="terrrain" unique_id=1270317564]
 top_level = true
 position = Vector2(4001, 266)
 scale = Vector2(1.0989593, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D100" type="Sprite2D" parent="terrrain" unique_id=883585244]
 top_level = true
 position = Vector2(3579.0002, 266.00003)
 scale = Vector2(1.0987078, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D101" type="Sprite2D" parent="terrrain" unique_id=2134428399]
 position = Vector2(3157, 266.00003)
 scale = Vector2(1.0987078, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D119" type="Sprite2D" parent="terrrain" unique_id=882862245]
 top_level = true
 position = Vector2(5100, 258)
 scale = Vector2(0.93229187, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D121" type="Sprite2D" parent="terrrain" unique_id=1410512062]
 position = Vector2(5296.0005, 457.00003)
 rotation = 1.5707964
 scale = Vector2(0.93229187, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D122" type="Sprite2D" parent="terrrain" unique_id=1724207232]
 position = Vector2(5296.416, 815.00006)
 rotation = 1.5707964
 scale = Vector2(0.932292, 0.7968399)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D120" type="Sprite2D" parent="terrrain" unique_id=812737967]
 position = Vector2(4718.952, 258.70798)
 scale = Vector2(1.0987078, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D102" type="Sprite2D" parent="terrrain" unique_id=934563479]
 position = Vector2(3097, 263.00003)
 scale = Vector2(1.0987078, 0.77949816)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D103" type="Sprite2D" parent="terrrain" unique_id=76342701]
 position = Vector2(3143, 73.99999)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D104" type="Sprite2D" parent="terrrain" unique_id=1742418525]
 position = Vector2(3565.0002, 74)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D105" type="Sprite2D" parent="terrrain" unique_id=852722589]
 position = Vector2(3987, 74)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D106" type="Sprite2D" parent="terrrain" unique_id=525184935]
 position = Vector2(4409, 74)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D107" type="Sprite2D" parent="terrrain" unique_id=1547478686]
 position = Vector2(4831.0005, 75)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D108" type="Sprite2D" parent="terrrain" unique_id=2007627622]
 position = Vector2(5253.0005, 75)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D109" type="Sprite2D" parent="terrrain" unique_id=984084449]
 position = Vector2(5675, 75)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D110" type="Sprite2D" parent="terrrain" unique_id=750801974]
 position = Vector2(6096.9517, 75.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D111" type="Sprite2D" parent="terrrain" unique_id=560675357]
 position = Vector2(6518.9517, 75.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D112" type="Sprite2D" parent="terrrain" unique_id=2136353979]
 position = Vector2(6940.952, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D113" type="Sprite2D" parent="terrrain" unique_id=536021913]
 position = Vector2(7362.952, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D118" type="Sprite2D" parent="terrrain" unique_id=1028681700]
 top_level = true
 position = Vector2(5538.9517, 1014.0413)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D123" type="Sprite2D" parent="terrrain" unique_id=2119741077]
 position = Vector2(5960.951, 1014.0413)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D124" type="Sprite2D" parent="terrrain" unique_id=715762444]
 position = Vector2(6382.903, 1014.0827)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D125" type="Sprite2D" parent="terrrain" unique_id=1340314092]
 top_level = true
 position = Vector2(6804.903, 1014.0827)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D126" type="Sprite2D" parent="terrrain" unique_id=53687492]
 position = Vector2(7226.9033, 1015.0827)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D127" type="Sprite2D" parent="terrrain" unique_id=154774581]
 position = Vector2(7648.9033, 1015.0827)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D128" type="Sprite2D" parent="terrrain" unique_id=1611311943]
 position = Vector2(8070.9517, 1015.0413)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D129" type="Sprite2D" parent="terrrain" unique_id=276810682]
 position = Vector2(8492.952, 1016.0413)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D130" type="Sprite2D" parent="terrrain" unique_id=1234011002]
 position = Vector2(8914.952, 1016.0413)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D131" type="Sprite2D" parent="terrrain" unique_id=255233423]
 position = Vector2(9045, 1013)
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D132" type="Sprite2D" parent="terrrain" unique_id=259899422]
 position = Vector2(9291.587, 764.0864)
 rotation = -1.5707964
 scale = Vector2(1.0991578, 1.1022898)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D133" type="Sprite2D" parent="terrrain" unique_id=613362446]
 position = Vector2(9291.001, 332.28436)
 rotation = -1.5707964
 scale = Vector2(1.1497604, 1.1022898)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D114" type="Sprite2D" parent="terrrain" unique_id=59338107]
 position = Vector2(7784.9517, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D115" type="Sprite2D" parent="terrrain" unique_id=717037325]
 position = Vector2(8206.952, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D116" type="Sprite2D" parent="terrrain" unique_id=415153222]
 position = Vector2(8628.952, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D117" type="Sprite2D" parent="terrrain" unique_id=789244495]
 top_level = true
@@ -1907,7 +1710,6 @@ position = Vector2(9050.951, 76.04135)
 rotation = 3.1415927
 scale = Vector2(1.0987078, 0.96005553)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D84" type="Sprite2D" parent="terrrain" unique_id=110880523]
 top_level = true
@@ -1915,7 +1717,6 @@ position = Vector2(4485.0005, 1064.1549)
 rotation = -1.5707964
 scale = Vector2(1.077153, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D85" type="Sprite2D" parent="terrrain" unique_id=1709315489]
 top_level = true
@@ -1923,28 +1724,24 @@ position = Vector2(4484.832, 651.65845)
 rotation = -1.5707964
 scale = Vector2(1.0763462, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D86" type="Sprite2D" parent="terrrain" unique_id=709077850]
 position = Vector2(4485.0005, 484.50076)
 rotation = -1.5707964
 scale = Vector2(1.0789466, 0.99299115)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D28" type="Sprite2D" parent="terrrain" unique_id=1531630893]
 position = Vector2(2554, 1321)
 rotation = 3.1415927
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D29" type="Sprite2D" parent="terrrain" unique_id=428664954]
 position = Vector2(2622, 1321)
 rotation = 3.1415927
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D30" type="Sprite2D" parent="terrrain" unique_id=1896848595]
 show_behind_parent = true
@@ -1952,7 +1749,6 @@ position = Vector2(2854, 1134.1958)
 rotation = 1.5707964
 scale = Vector2(0.86976564, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D19" type="Sprite2D" parent="terrrain" unique_id=612856562]
 top_level = true
@@ -1960,51 +1756,43 @@ position = Vector2(2014, 917)
 rotation = 1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D20" type="Sprite2D" parent="terrrain" unique_id=493966042]
 position = Vector2(2014, 1331)
 rotation = 1.5707964
 scale = Vector2(1.0833333, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D10" type="Sprite2D" parent="terrrain" unique_id=1962228992]
 position = Vector2(667, 404)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D11" type="Sprite2D" parent="terrrain" unique_id=555697200]
 position = Vector2(854, 405)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D4" type="Sprite2D" parent="terrrain" unique_id=403048460]
 position = Vector2(295, 100)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D5" type="Sprite2D" parent="terrrain" unique_id=2065992152]
 position = Vector2(516.8261, 99)
 rotation = 3.1415927
 scale = Vector2(0.99388593, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D6" type="Sprite2D" parent="terrrain" unique_id=1080519461]
 position = Vector2(901, 130)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D8" type="Sprite2D" parent="terrrain" unique_id=1340211042]
 position = Vector2(1280, 131)
 rotation = 3.1415927
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D17" type="Sprite2D" parent="terrrain" unique_id=1210857520]
 top_level = true
@@ -2012,14 +1800,12 @@ position = Vector2(1482, 131)
 rotation = 3.1415927
 scale = Vector2(1, 0.9999997)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D23" type="Sprite2D" parent="terrrain" unique_id=590828904]
 position = Vector2(2005, 126.99999)
 rotation = 3.1415927
 scale = Vector2(1, 0.83065706)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D24" type="Sprite2D" parent="terrrain" unique_id=1204187656]
 show_behind_parent = true
@@ -2028,55 +1814,47 @@ position = Vector2(2146, 126.999985)
 rotation = 3.1415927
 scale = Vector2(1, 0.83065706)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D25" type="Sprite2D" parent="terrrain" unique_id=745482571]
 position = Vector2(2327, 353)
 rotation = -1.5707964
 scale = Vector2(1, 0.83065706)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D26" type="Sprite2D" parent="terrrain" unique_id=1650095294]
 position = Vector2(2327, 737)
 rotation = -1.5707964
 scale = Vector2(1, 0.83065706)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D27" type="Sprite2D" parent="terrrain" unique_id=558682549]
 position = Vector2(2327, 1116.0455)
 rotation = -1.5707964
 scale = Vector2(0.97419554, 0.83065706)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D18" type="Sprite2D" parent="terrrain" unique_id=481307904]
 position = Vector2(1680, 349)
 rotation = -1.5707964
 scale = Vector2(0.9890278, 0.9999997)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D22" type="Sprite2D" parent="terrrain" unique_id=1186371750]
 position = Vector2(1779, 346)
 rotation = 1.5707964
 scale = Vector2(0.9890278, 0.9999997)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D2" type="Sprite2D" parent="terrrain" unique_id=2008082859]
 top_level = true
 position = Vector2(661, 228)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D3" type="Sprite2D" parent="terrrain" unique_id=1755948342]
 top_level = true
 position = Vector2(1036.5, 227)
 scale = Vector2(0.9609375, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="Sprite2D7" type="Sprite2D" parent="terrrain" unique_id=173101350]
 top_level = true
@@ -2084,7 +1862,6 @@ position = Vector2(1238, 388.89984)
 rotation = 1.5707964
 scale = Vector2(0.753074, 1)
 texture = ExtResource("8_44y22")
-script = ExtResource("9_68qsa")
 
 [node name="checkpoint" parent="terrrain" unique_id=936984467 instance=ExtResource("20_mp3bh")]
 z_index = -1
@@ -7197,6 +6974,7 @@ volume_db = 5.5
 
 [node name="archer" parent="." unique_id=1323104808 instance=ExtResource("25_v034q")]
 position = Vector2(1413, 443)
+script = null
 
 [node name="sword" parent="." unique_id=1024273616 instance=ExtResource("26_qg0cu")]
 position = Vector2(334, 655)
@@ -7215,9 +6993,11 @@ position = Vector2(3897, 2558)
 
 [node name="archer2" parent="." unique_id=598410924 instance=ExtResource("25_v034q")]
 position = Vector2(7242, 2450)
+script = null
 
 [node name="archer3" parent="." unique_id=1613093336 instance=ExtResource("25_v034q")]
 position = Vector2(8813, 2100)
+script = null
 
 [node name="sword4" parent="." unique_id=1444299275 instance=ExtResource("26_qg0cu")]
 position = Vector2(7704, 1532)
@@ -7230,6 +7010,7 @@ position = Vector2(5299, 1532)
 
 [node name="archer4" parent="." unique_id=1307945757 instance=ExtResource("25_v034q")]
 position = Vector2(3687, 234)
+script = null
 
 [node name="boss" parent="." unique_id=2146887127 instance=ExtResource("28_qg0cu")]
 position = Vector2(6633, 963.00006)

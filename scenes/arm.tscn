@@ -1,30 +1,30 @@
 [gd_scene format=3 uid="uid://csuo2mhxml2ho"]
 
-[ext_resource type="Script" uid="uid://b0181o74qlkwx" path="res://script/arm.gd" id="1_muf2m"]
-[ext_resource type="Texture2D" uid="uid://n8wepbyhabah" path="res://assets/arm_projectile_glowing.png" id="1_q8oh2"]
+[ext_resource type="Script" uid="uid://b0181o74qlkwx" path="res://script/arm.gd" id="1_atp4i"]
+[ext_resource type="Texture2D" uid="uid://n8wepbyhabah" path="res://assets/arm_projectile_glowing.png" id="2_0188x"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_muf2m"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(0, 0, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dy6di"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(100, 0, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3j5xu"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(200, 0, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_k0nq1"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(0, 100, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mg0tv"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(100, 100, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o1qxq"]
-atlas = ExtResource("1_q8oh2")
+atlas = ExtResource("2_0188x")
 region = Rect2(200, 100, 100, 100)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3fxfg"]
@@ -59,7 +59,7 @@ size = Vector2(72.5, 28)
 [node name="arm" type="Area2D" unique_id=1921169634]
 collision_layer = 46
 collision_mask = 46
-script = ExtResource("1_muf2m")
+script = ExtResource("1_atp4i")
 
 [node name="fly" type="AnimatedSprite2D" parent="." unique_id=1042065013]
 scale = Vector2(2, 2)
